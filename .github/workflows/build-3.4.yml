@@ -35,7 +35,7 @@ jobs:
       env:
         KERNEL: 3.4
       run: |
-        ./toolchain-mipsel
+        cd ./toolchain-mipsel
         sh dl_toolchain.sh
         mkdir -p /opt/images/
     - name: Build Firmware
