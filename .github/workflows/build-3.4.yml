@@ -35,7 +35,7 @@ jobs:
       env:
         KERNEL: 3.4
       run: |
-        cd ./toolchain-mipsel
+        cd /toolchain-mipsel
         sh dl_toolchain.sh
         mkdir -p /opt/images/
     - name: Build Firmware
@@ -43,7 +43,7 @@ jobs:
         TNAME: MI-3
         KERNEL: 3.4
       run: |
-        cd ./trunk
+        cd /trunk
         if [ ! -f configs/templates/$TNAME.config ] ; then
         echo "configs/templates/$TNAME.config not found "
         exit 1
